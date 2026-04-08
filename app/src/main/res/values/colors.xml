@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary_seed">#2563EB</color>
+    <color name="surface_dark">#0B1220</color>
+    <color name="surface_dark_2">#111827</color>
+    <color name="surface_light">#F8FAFC</color>
+    <color name="text_light">#E5EEF8</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_dark">#0F172A</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_red">#EF4444</color>
+</resources>
