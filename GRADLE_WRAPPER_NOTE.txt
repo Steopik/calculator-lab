@@ -1,0 +1,1 @@
+This archive includes gradlew scripts and gradle-wrapper.properties, but may not include gradle-wrapper.jar. If wrapper jar is missing, run "gradle wrapper" once from the project root using installed Gradle, then use .\gradlew.bat assembleDebug.
